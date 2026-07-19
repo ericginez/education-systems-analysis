@@ -18,6 +18,10 @@ et numériques afin de produire une première sélection de pays pertinents.
 L’analyse constitue un outil exploratoire d’aide à la décision. Elle ne
 remplace pas une étude de marché complète.
 
+## Présentation
+
+- [Consulter la présentation de soutenance au format PDF](presentation/projet-02-analyse-systemes-educatifs.pdf)
+
 ## Objectifs
 
 Le projet consiste à :
@@ -188,6 +192,8 @@ L’approche présente plusieurs limites :
 │       └── top-5-pays-par-indicateur.csv
 ├── docs/
 │   └── methodologie.md
+├── presentation/
+│   └── projet-02-analyse-systemes-educatifs.pdf
 ├── analyse-systemes-educatifs.ipynb
 ├── poetry.lock
 ├── pyproject.toml
